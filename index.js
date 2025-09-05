@@ -9,10 +9,11 @@ function generate(){
     let random1 = ""
     let random2 = ""
     for (let i = 0; i < 15; i++){
-            let random = Math.floor(Math.random() * characters.length) 
-            random1 += characters[random]
-            random2 += characters[random]
-            password1El.value = random1
-            password2El.value = random2
-            }
+        let randomIndex1 = Math.floor(Math.random() * characters.length)
+        let randomIndex2 = Math.floor(Math.random() * characters.length) 
+        random1 += characters[randomIndex1]
+        random2 += characters[randomIndex2]
+        }
+    password1El.value = random1
+    password2El.value = random2
 }
